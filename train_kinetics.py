@@ -13,7 +13,7 @@ from torch_geometric.data import DataLoader
 from dataset import Kinetics_finetune_Dataset
 from utils import set_seed, rmse, mae, pearson
 from scipy import stats
-from model_tankbind_att_dual_loss_dropout_unimol_mlp_promlp3_DTA_cat2_2_score_norm1_3layermlp import GNNModel, Config
+from model import ProMoBind, Config
 import wandb
 
 
