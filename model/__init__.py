@@ -1,9 +1,9 @@
+from .config import Config
 from .model_promosite import ProMoSite
 from .model_promobind import ProMoBind
-from .config import Config
 
 __all__ = [
+    "Config",
     "ProMoSite",
     "ProMoBind",
-    "Config",
 ]
