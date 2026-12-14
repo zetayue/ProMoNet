@@ -201,7 +201,7 @@ def main():
 
         # Setup model configurations
         config = Config(dim_interact=args.dim_interact, dropout=args.dropout, task=args.task)
-        model = GNNModel(config).to(device)
+        model = ProMoBind(config).to(device)
 
         # Training and inference processes
         optimizer = optim.Adam(model.parameters(), lr=args.lr)
